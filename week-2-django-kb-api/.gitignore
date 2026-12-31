@@ -4,6 +4,7 @@ venv/
 
 # Environment variables
 .env
+.env.*
 
 # Python
 __pycache__/
@@ -11,6 +12,7 @@ __pycache__/
 *.pyo
 
 # Django
+*.log
 db.sqlite3
 staticfiles/
 
